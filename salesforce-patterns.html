@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A shared pattern library for Salesforce · Joseph Dang</title>
+<meta name="description" content="How the design team built reusable Salesforce patterns for case management, referrals and in-app guidance.">
+<meta property="og:title" content="A shared pattern library for Salesforce · Joseph Dang">
+<meta property="og:description" content="How the design team built reusable Salesforce patterns for case management, referrals and in-app guidance.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://colourmedang.com/images/3f99b515.webp">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600&display=swap">
+<style>
+body{margin:0}
+a{color:#0A3CC2}a:hover{color:#062A8A}
+a:focus-visible{outline:3px solid #0A3CC2;outline-offset:3px}
+@media (prefers-reduced-motion: reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+.zoom-hint{display:none}@media (max-width:640px){.zoom-hint{display:inline}}
+@media screen and (prefers-reduced-motion: no-preference){
+a{transition:color .15s ease}
+.arr{display:inline-block;transition:transform .22s cubic-bezier(.2,.7,.2,1)}
+a:hover .arr,a:focus-visible .arr{transform:translateX(3px)}
+a:hover .arr-l,a:focus-visible .arr-l{transform:translateX(-3px)}
+a img{transition:opacity .2s ease}
+a:hover img{opacity:.92}
+main h1,main h1+p{animation:jd-in .5s cubic-bezier(.2,.7,.2,1) both}
+main h1+p{animation-delay:.06s}
+@keyframes jd-in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@supports (animation-timeline: view()){
+main figure,main>section~section,main>figure~section{animation:jd-in linear both;animation-timeline:view();animation-range:entry 0% entry 25%}
+}
+}
+</style>
+</head>
+<body>
+<div style="font-family: 'Public Sans', system-ui, sans-serif; color: #111111; background: #F4F4F4; font-size: 16px; line-height: 1.5">
+<div style="max-width: 1440px; margin: 0 auto; padding: 0 clamp(20px, 4vw, 56px); box-sizing: border-box">
+
+<header style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 4px 32px; padding: 12px 0; border-bottom: 1px solid #111111">
+<a href="./" style="color: #111111; font-weight: 600; text-decoration: none; padding: 10px 0">Joseph Dang</a>
+<nav aria-label="Main" style="display: flex; flex-wrap: wrap; gap: 4px 28px">
+<a href="./" style="padding: 10px 0">Work</a>
+<a href="how-i-lead.html" style="padding: 10px 0">How I lead</a>
+<a href="contact.html" style="padding: 10px 0">Contact</a>
+</nav>
+</header>
+
+<main>
+
+<section style="display: flex; flex-direction: column; gap: 28px; padding: clamp(40px, 6vw, 88px) 0 clamp(32px, 4vw, 56px)">
+<p style="margin: 0; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: #555555">Case study · Enterprise platforms · Design systems · Leadership</p>
+<h1 style="margin: 0; overflow-wrap: break-word; hyphens: manual; font-size: clamp(36px, 5.6vw, 80px); line-height: 1.02; font-weight: 600; letter-spacing: -0.03em">A shared pattern library for Salesforce</h1>
+<p style="margin: 0; font-size: clamp(20px, 2vw, 28px); line-height: 1.3; max-width: 30em; color: #2B2B2B">Reusable Salesforce patterns for case management, student records and interaction notes, designed to stay on the configuration side of the line wherever we could.</p>
+<dl aria-label="Summary" style="margin: 0; display: flex; flex-direction: column; border-bottom: 1px solid #111111; max-width: 64em"><div style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 12px 0 14px; border-top: 1px solid #111111"><dt style="flex: 0 0 150px; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: #555555; padding-top: 5px">Problem</dt><dd style="flex: 1 1 320px; min-width: 0; margin: 0; font-size: clamp(18px, 1.5vw, 20px); line-height: 1.4">Product teams on Salesforce were solving the same jobs in different ways, and custom builds were adding up.</dd></div><div style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 12px 0 14px; border-top: 1px solid #111111"><dt style="flex: 0 0 150px; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: #555555; padding-top: 5px">What I did</dt><dd style="flex: 1 1 320px; min-width: 0; margin: 0; font-size: clamp(18px, 1.5vw, 20px); line-height: 1.4">Set which patterns came first and the rules for configuration versus custom build, and ran the governance that kept them consistent.</dd></div><div style="display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 12px 0 14px; border-top: 1px solid #111111"><dt style="flex: 0 0 150px; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: #555555; padding-top: 5px">Result</dt><dd style="flex: 1 1 320px; min-width: 0; margin: 0; font-size: clamp(18px, 1.5vw, 20px); line-height: 1.4">A shared library used in every product: fewer custom builds, more consistency and faster delivery.</dd></div></dl>
+<dl style="margin: 8px 0 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 150px), 1fr)); gap: 0 24px; border-bottom: 1px solid #111111">
+<div style="display: flex; flex-direction: column; gap: 4px; padding: 12px 0 16px; border-top: 1px solid #111111"><dt style="font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: #555555">For</dt><dd style="margin: 0">IT division, Department of Education</dd></div>
+<div style="display: flex; flex-direction: column; gap: 4px; padding: 12px 0 16px; border-top: 1px solid #111111"><dt style="font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: #555555">Platforms</dt><dd style="margin: 0">Salesforce and ServiceNow</dd></div>
+<div style="display: flex; flex-direction: column; gap: 4px; padding: 12px 0 16px; border-top: 1px solid #111111"><dt style="font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: #555555">Team</dt><dd style="margin: 0">Product designers, a front-end designer and functional analysts</dd></div>
+<div style="display: flex; flex-direction: column; gap: 4px; padding: 12px 0 16px; border-top: 1px solid #111111"><dt style="font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: #555555">My role</dt><dd style="margin: 0">Lead. Set priorities and scope, and ran design governance</dd></div>
+<div style="display: flex; flex-direction: column; gap: 4px; padding: 12px 0 16px; border-top: 1px solid #111111"><dt style="font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: #555555">Year</dt><dd style="margin: 0">2023 to now</dd></div>
+</dl>
+</section>
+
+<figure style="margin: 0; display: flex; flex-direction: column; gap: 10px"><img src="images/3f99b515.webp" alt="Concept of the case management pattern: a support case record with its action plan, a short new interaction summary form and a referral tracker, on a dark background." style="display: block; width: 100%; height: auto; aspect-ratio: 2400 / 1500; object-fit: cover; background: #15171C"><figcaption style="color: #2B2B2B; max-width: 52em"><span style="font-weight: 600; color: #111111">1</span> · The case management pattern: a support case with its action plan, a short interaction form and a referral tracker. Concept, with dummy data.</figcaption></figure>
+
+<div style="height: clamp(40px, 5vw, 72px)"></div>
+
+<section style="display: flex; flex-wrap: wrap; gap: 16px 48px; padding: 14px 0 clamp(48px, 6vw, 88px); border-top: 1px solid #111111">
+<div style="flex: 1 1 220px; min-width: 0; display: flex; gap: 16px; align-items: baseline">
+<span style="font-weight: 600">01</span>
+<h2 style="margin: 0; font-size: 16px; line-height: 1.5; font-weight: 600">The problem</h2>
+</div>
+<div style="flex: 3 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
+<p style="margin: 0; font-size: clamp(20px, 1.8vw, 24px); line-height: 1.4; max-width: 44em">Several product teams were building on Salesforce at the same time. The same jobs could look and work differently in each product.</p><ul style="margin: 0; padding-left: 20px; display: flex; flex-direction: column; gap: 8px; color: #2B2B2B; max-width: 44em"><li>Jobs like managing a case, logging a call or making a referral came up in almost every product.</li><li>Many staff had never used Salesforce before, and some default layouts were hard for them to follow.</li><li>Custom builds cost more to make and support, so the bar for going custom had to be clear.</li><li>Victorian Government products use Ripple, a design system built for websites. It didn’t map directly onto Salesforce.</li></ul>
+</div>
+</section>
+
+<section style="display: flex; flex-wrap: wrap; gap: 16px 48px; padding: 14px 0 clamp(48px, 6vw, 88px); border-top: 1px solid #111111">
+<div style="flex: 1 1 220px; min-width: 0; display: flex; gap: 16px; align-items: baseline">
+<span style="font-weight: 600">02</span>
+<h2 style="margin: 0; font-size: 16px; line-height: 1.5; font-weight: 600">How we worked</h2>
+</div>
+<div style="flex: 3 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
+<ul style="margin: 0; padding-left: 20px; display: flex; flex-direction: column; gap: 8px; color: #2B2B2B; max-width: 44em"><li><strong>Out of the box first.</strong> We started from what Salesforce does natively, and only proposed custom work when users clearly needed it.</li><li><strong>A seat at the table.</strong> Design was a voting member of the Salesforce Design Authority, working closely with solution architecture.</li><li><strong>Within the rules.</strong> We worked inside the agreed framework for what counts as configuration and what counts as custom build.</li><li><strong>Ripple to Salesforce.</strong> Our front-end designer and the design system team adapted Ripple into Salesforce-specific components.</li><li><strong>Regular governance.</strong> A fortnightly design system governance meeting, and a monthly update from the design system team.</li></ul>
+</div>
+</section>
+
+<section style="display: flex; flex-wrap: wrap; gap: 16px 48px; padding: 14px 0 clamp(48px, 6vw, 88px); border-top: 1px solid #111111">
+<div style="flex: 1 1 220px; min-width: 0; display: flex; gap: 16px; align-items: baseline">
+<span style="font-weight: 600">03</span>
+<h2 style="margin: 0; font-size: 16px; line-height: 1.5; font-weight: 600">Three patterns, three decisions</h2>
+</div>
+<div style="flex: 3 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
+<p style="margin: 8px 0 0; font-weight: 600; font-size: 18px">Logging an interaction: when to go custom</p><ul style="margin: 0; padding-left: 20px; display: flex; flex-direction: column; gap: 8px; color: #2B2B2B; max-width: 44em"><li>The out-of-the-box New Interaction Note form asks for a lot at once: rich text, attachments, attendees and sharing.</li><li>We mocked up the default against a custom New button in two locations, opening a short form.</li><li>We recommended the short form, showing only the fields staff must see when creating and viewing a note.</li></ul><figure style="margin: 0; display: flex; flex-direction: column; gap: 10px"><div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap: 24px; align-items: start; padding: clamp(16px, 3vw, 40px); background: #E4E4E4"><div><p style="margin: 0 0 8px; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: #555555">Out of the box</p><img loading="lazy" decoding="async" src="images/f2ae0d05.jpg" alt="The default Salesforce New Interaction Note form: rich-text notes, file uploads, next steps, interaction details, attendees and sharing settings." style="display: block; width: 100%; height: auto; aspect-ratio: 778 / 1082; object-fit: cover; border: 1px solid #D0D0D0; box-sizing: border-box; background: #FFFFFF"></div><div><p style="margin: 0 0 8px; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: #555555">What we recommended</p><img loading="lazy" decoding="async" src="images/425a00ad.jpg" alt="A short New Interaction Summary form with title, date, type, confidentiality and service type, and the account filled in. The account name is blurred." style="display: block; width: 100%; height: auto; aspect-ratio: 653 / 390; object-fit: cover; border: 1px solid #D0D0D0; box-sizing: border-box; background: #FFFFFF"></div></div><figcaption style="color: #2B2B2B; max-width: 52em"><span style="font-weight: 600; color: #111111">2</span> · Logging an interaction. The default form asks for everything at once. We recommended a short form with only the fields staff must see.</figcaption></figure><figure style="margin: 0; display: flex; flex-direction: column; gap: 10px"><img src="images/05c48800.webp" alt="Three rows of Salesforce record page mock-ups comparing the out-of-the-box interaction component with a custom New Interaction Summary button in two different locations, each opening a short form." style="display: block; width: 100%; height: auto; aspect-ratio: 1796 / 1727; object-fit: cover; border: 1px solid #D0D0D0; box-sizing: border-box; background: #FFFFFF"><figcaption style="color: #2B2B2B; max-width: 52em"><span style="font-weight: 600; color: #111111">3</span> · The options side by side: out of the box, then a custom button in two places, each opening a short form.</figcaption></figure><p style="margin: 8px 0 0; font-weight: 600; font-size: 18px">Student records: making a long record easy to scan</p><ul style="margin: 0; padding-left: 20px; display: flex; flex-direction: column; gap: 8px; color: #2B2B2B; max-width: 44em"><li>Student records hold a lot: contact details, education and training, support needs.</li><li>We tested layouts that group fields into sections by importance, and moved related records like applications and cases into their own tab.</li><li>We also compared stacked and side-by-side labels to see which was easier to scan.</li></ul><figure style="margin: 0; display: flex; flex-direction: column; gap: 10px"><a href="images/3f3154d3.webp" target="_blank" rel="noopener" style="display: block" aria-label="Open the full-size image in a new tab"><img loading="lazy" decoding="async" src="images/3f3154d3.webp" alt="Salesforce student record mock-ups showing a Details tab with grouped field sections and a Related tab listing applications, accounts and contacts." style="display: block; width: 100%; height: auto; aspect-ratio: 2400 / 937; object-fit: cover; border: 1px solid #D0D0D0; box-sizing: border-box; background: #FFFFFF"></a><figcaption style="color: #2B2B2B; max-width: 52em"><span style="font-weight: 600; color: #111111">4</span> · Student record: the Details and Related tabs.<span class="zoom-hint"> Tap to enlarge.</span></figcaption></figure><figure style="margin: 0; display: flex; flex-direction: column; gap: 10px"><img loading="lazy" decoding="async" src="images/ac5f1d6e.webp" alt="Alternative student record layouts with more field sections, including student support details, and cases added to the related lists." style="display: block; width: 100%; height: auto; aspect-ratio: 2400 / 1272; object-fit: cover; border: 1px solid #D0D0D0; box-sizing: border-box; background: #FFFFFF"><figcaption style="color: #2B2B2B; max-width: 52em"><span style="font-weight: 600; color: #111111">5</span> · An alternative layout with support details and cases added.</figcaption></figure><p style="margin: 8px 0 0; font-weight: 600; font-size: 18px">Action plans: using what Salesforce already has</p><ul style="margin: 0; padding-left: 20px; display: flex; flex-direction: column; gap: 8px; color: #2B2B2B; max-width: 44em"><li>Support cases follow a set rhythm, like an initial meeting then check-ins at 6 weeks and 3 months.</li><li>Salesforce Action Plans already does this natively, so we designed around it.</li><li>An admin sets up a template once. Staff create a plan from it on a case, work through the tasks, and close the plan when everything is done.</li></ul><figure style="margin: 0; display: flex; flex-direction: column; gap: 10px"><a href="images/691658b3.png" target="_blank" rel="noopener" style="display: block" aria-label="Open the full-size image in a new tab"><img loading="lazy" decoding="async" src="images/691658b3.png" alt="Flow diagram: business admin creates an action plan template, staff create a plan from it, staff complete tasks, staff can optionally add tasks, then close the plan." style="display: block; width: 100%; height: auto; aspect-ratio: 1477 / 366; object-fit: cover; border: 1px solid #D0D0D0; box-sizing: border-box; background: #FFFFFF"></a><figcaption style="color: #2B2B2B; max-width: 52em"><span style="font-weight: 600; color: #111111">6</span> · The action plan flow, from template to closed plan.<span class="zoom-hint"> Tap to enlarge.</span></figcaption></figure><figure style="margin: 0; display: flex; flex-direction: column; gap: 10px"><a href="images/1208c751.webp" target="_blank" rel="noopener" style="display: block" aria-label="Open the full-size image in a new tab"><img loading="lazy" decoding="async" src="images/1208c751.webp" alt="Salesforce screens showing an action plan on a case with three tasks, the action plan record, and the New Action Plan form with a document checklist." style="display: block; width: 100%; height: auto; aspect-ratio: 2400 / 778; object-fit: cover; border: 1px solid #D0D0D0; box-sizing: border-box; background: #FFFFFF"></a><figcaption style="color: #2B2B2B; max-width: 52em"><span style="font-weight: 600; color: #111111">7</span> · Action plans on a case, using native Salesforce features. Names and internal details blurred.<span class="zoom-hint"> Tap to enlarge.</span></figcaption></figure>
+</div>
+</section>
+
+<section style="display: flex; flex-wrap: wrap; gap: 16px 48px; padding: 14px 0 clamp(48px, 6vw, 88px); border-top: 1px solid #111111">
+<div style="flex: 1 1 220px; min-width: 0; display: flex; gap: 16px; align-items: baseline">
+<span style="font-weight: 600">04</span>
+<h2 style="margin: 0; font-size: 16px; line-height: 1.5; font-weight: 600">The pattern library</h2>
+</div>
+<div style="flex: 3 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
+<p style="margin: 0; font-size: clamp(20px, 1.8vw, 24px); line-height: 1.4; max-width: 44em">The patterns became a shared library that every product team builds from.</p><ul style="margin: 0; padding-left: 20px; display: flex; flex-direction: column; gap: 8px; color: #2B2B2B; max-width: 44em"><li>A front door to services, and a landing page</li><li>Case management and notes</li><li>Referrals</li><li>Interaction summaries, student records and action plans</li><li>In-app guidance to help staff through change</li></ul>
+</div>
+</section>
+
+<section style="display: flex; flex-wrap: wrap; gap: 16px 48px; padding: 14px 0 clamp(48px, 6vw, 88px); border-top: 1px solid #111111">
+<div style="flex: 1 1 220px; min-width: 0; display: flex; gap: 16px; align-items: baseline">
+<span style="font-weight: 600">05</span>
+<h2 style="margin: 0; font-size: 16px; line-height: 1.5; font-weight: 600">My role</h2>
+</div>
+<div style="flex: 3 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
+<ul style="margin: 0; padding-left: 20px; display: flex; flex-direction: column; gap: 8px; color: #2B2B2B; max-width: 44em"><li>Chose which patterns came first, and set the scope for each.</li><li>Oversaw the Ripple to Salesforce work through fortnightly governance and monthly updates.</li><li>The detailed design was done by the team.</li></ul>
+</div>
+</section>
+
+<section style="display: flex; flex-wrap: wrap; gap: 16px 48px; padding: 14px 0 clamp(48px, 6vw, 88px); border-top: 1px solid #111111">
+<div style="flex: 1 1 220px; min-width: 0; display: flex; gap: 16px; align-items: baseline">
+<span style="font-weight: 600">06</span>
+<h2 style="margin: 0; font-size: 16px; line-height: 1.5; font-weight: 600">The outcome</h2>
+</div>
+<div style="flex: 3 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
+<ul style="margin: 0; padding-left: 20px; display: flex; flex-direction: column; gap: 8px; color: #2B2B2B; max-width: 44em"><li>Shared patterns now used in every product.</li><li>Fewer custom builds.</li><li>More consistency across products.</li><li>Faster delivery, because teams start from patterns that have already been tested.</li></ul>
+</div>
+</section>
+
+<section style="display: flex; flex-wrap: wrap; gap: 16px 48px; padding: 14px 0 clamp(48px, 6vw, 88px); border-top: 1px solid #111111">
+<div style="flex: 1 1 220px; min-width: 0; display: flex; gap: 16px; align-items: baseline">
+<span style="font-weight: 600">07</span>
+<h2 style="margin: 0; font-size: 16px; line-height: 1.5; font-weight: 600">What I’d do differently</h2>
+</div>
+<div style="flex: 3 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
+<p style="margin: 0; font-size: clamp(20px, 1.8vw, 24px); line-height: 1.4; max-width: 44em">I’d write down the rule for configuration versus custom build much earlier. Until it was on paper, teams re-argued it at the Design Authority, one project at a time.</p>
+</div>
+</section>
+
+<nav aria-label="More work" style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 16px 48px; padding: 14px 0 clamp(56px, 7vw, 104px); border-top: 1px solid #111111">
+<a href="./" style="padding: 10px 0"><span class="arr arr-l" aria-hidden="true">←</span> All work</a>
+<a href="privacy-for-schools.html" style="padding: 10px 0; font-size: clamp(20px, 2vw, 28px); line-height: 1.3; font-weight: 600">Next: Making privacy work for schools <span class="arr" aria-hidden="true">→</span></a>
+</nav>
+
+</main>
+
+<footer style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 32px; padding: 14px 0 40px; border-top: 1px solid #111111; color: #555555">
+<div>Joseph Dang</div>
+<div>Melbourne, Australia</div>
+</footer>
+
+</div>
+</div>
+</body>
+</html>
